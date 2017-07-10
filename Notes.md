@@ -1,0 +1,13 @@
+[Microsoft Docs on File system filter drivers](https://docs.microsoft.com/en-us/windows-hardware/drivers/ifs/file-system-filter-drivers)
+
+[CodeProject Tutorial on File System Filter Drivers](https://www.codeproject.com/Articles/43586/File-System-Filter-Driver-Tutorial)
+
+Things you need:
+
+[Windows SDK For Windows 10](https://go.microsoft.com/fwlink/p/?LinkID=845298)
+
+[Windows WDK For Windows 10](https://go.microsoft.com/fwlink/p/?LinkId=845980)
+
+### What we need to do to register this thing
+
+[Microsoft Request for Mini Filter Altitude](https://docs.microsoft.com/en-us/windows-hardware/drivers/ifs/minifilter-altitude-request)
