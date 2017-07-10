@@ -17,6 +17,15 @@ Things you need:
 
 [File System Driver Samples](https://docs.microsoft.com/en-us/windows-hardware/drivers/samples/file-system-driver-samples)
 
+### How do I sign this thing?
+
+in command line (visual studio native tools)
+
+```
+signtool sign FsFilter1.sys /sha1 F5053DDD32DECAB95A38F0FF17BAED8597FFB62D
+```
+
+
 ### Unanswered questions 
 
 * How do I test and load this thing?
