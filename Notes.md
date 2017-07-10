@@ -22,8 +22,9 @@ Things you need:
 in command line (visual studio native tools)
 
 ```
-signtool sign FsFilter1.sys /sha1 F5053DDD32DECAB95A38F0FF17BAED8597FFB62D <-- the SHA-1 of my cac cert..
+signtool sign /sha1 F5053DDD32DECAB95A38F0FF17BAED8597FFB62D FsFilter1.sys  
 ```
+The hex ID in the above example is the fingerprint of my CAC Cert (listed when you run signtool without said example)
 
 
 ### Unanswered questions 
