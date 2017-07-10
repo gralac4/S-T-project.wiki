@@ -11,3 +11,13 @@ Things you need:
 ### What we need to do to register this thing
 
 [Microsoft Request for Mini Filter Altitude](https://docs.microsoft.com/en-us/windows-hardware/drivers/ifs/minifilter-altitude-request)
+
+
+### Minifilter Examples
+
+[File System Driver Samples](https://docs.microsoft.com/en-us/windows-hardware/drivers/samples/file-system-driver-samples)
+
+### Unanswered questions 
+
+* How do I test and load this thing?
+
