@@ -31,3 +31,10 @@ The hex ID in the above example is the fingerprint of my CAC Cert (listed when y
 
 * How do I test and load this thing?
 
+### Visual Studio Remote Debugging
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/provision-a-target-computer-wdk-8-1
+
+If we get a remote windows 10 host setup, we can use the WDK Test Target stuff to remote install and debug the driver.
+
+This is probably the way to go.
