@@ -1,6 +1,6 @@
 [Microsoft Docs on File system filter drivers](https://docs.microsoft.com/en-us/windows-hardware/drivers/ifs/file-system-filter-drivers)
 
-[CodeProject Tutorial on File System Filter Drivers](https://www.codeproject.com/Articles/43586/File-System-Filter-Driver-Tutorial)
+~~[CodeProject Tutorial on File System Filter Drivers](https://www.codeproject.com/Articles/43586/File-System-Filter-Driver-Tutorial)~~
 
 Things you need:
 
@@ -11,6 +11,10 @@ Things you need:
 ### What we need to do to register this thing
 
 [Microsoft Request for Mini Filter Altitude](https://docs.microsoft.com/en-us/windows-hardware/drivers/ifs/minifilter-altitude-request)
+
+### Provisioning Windows Driver Debug
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/provision-a-target-computer-wdk-8-1
 
 
 ### Minifilter Examples
